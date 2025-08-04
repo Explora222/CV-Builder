@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CVFLEX 🔥 | The Elite CV Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button id="theme-toggle">🌙 Toggle Theme</button>
+
+  <div class="container">
+    <!-- Left Panel: Input Form -->
+    <div class="editor">
+      <h1>🧠 Build Your CV</h1>
+      
+      <label>Full Name:</label>
+      <input type="text" id="fullName" oninput="updateCV()" placeholder="e.g. Shumani Monyai" />
+
+      <label>Title:</label>
+      <input type="text" id="jobTitle" oninput="updateCV()" placeholder="e.g. Full Stack Developer" />
+
+      <label>Profile Image:</label>
+      <input type="file" id="profileImage" accept="image/*" onchange="uploadImage(event)" />
+
+      <label>Summary:</label>
+      <textarea id="summary" oninput="updateCV()" placeholder="Tell us about yourself..."></textarea>
+
+      <label>Skills:</label>
+      <textarea id="skills" oninput="updateCV()" placeholder="e.g. HTML, CSS, JS, React..."></textarea>
+
+      <label>Experience:</label>
+      <textarea id="experience" oninput="updateCV()" placeholder="Job title, company, years..."></textarea>
+
+      <button onclick="downloadPDF()">📄 Download CV</button>
+    </div>
+
+    <!-- Right Panel: CV Preview -->
+    <div class="preview" id="cvPreview">
+      <div class="profile-pic" id="imagePreview"></div>
+      <h2 id="previewName">Your Name</h2>
+      <h4 id="previewTitle">Your Job Title</h4>
+      <hr />
+      <h3>Summary</h3>
+      <p id="previewSummary">This is a short summary about you...</p>
+
+      <h3>Skills</h3>
+      <p id="previewSkills">HTML, CSS, JavaScript</p>
+
+      <h3>Experience</h3>
+      <p id="previewExperience">Your job experiences will appear here.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>🔥 Built with love by Shumani Monyai | CVFLEX &copy; 2025</p>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
